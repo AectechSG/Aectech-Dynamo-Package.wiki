@@ -14,7 +14,7 @@ This section contains all nodes and sub-category that are within the **Visualisa
 **Data** - The input data
 
 #### Additional Function
-- NIL
+- Node resizer
 
 ## Watch Image
 <p align="left">
@@ -28,4 +28,5 @@ This section contains all nodes and sub-category that are within the **Visualisa
 **Image** - The input data
 
 #### Additional Function
-- Right click to export image
+- Right-click to export image
+- Node resizer
