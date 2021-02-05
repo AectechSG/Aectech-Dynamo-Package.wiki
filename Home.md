@@ -7,7 +7,7 @@
 ##### What is this wiki for?
 - This wiki is for learning about using the Aectech dynamo package, which supports DynamoSandbox, Dynamo for Revit, and Dynamo for Civid3D.
 
-##### Need for help and ideas?
+##### Need any help and ideas to develop own custom solutions?
 - Checkout [our official website](https://aec-tech.net/) and [our blogs](http://aectechy.com/blog/).
 
 
