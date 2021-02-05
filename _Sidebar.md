@@ -4,18 +4,17 @@
 
 ## Nodes
 
-* [AECTech]()
-  * [About]()
-  * [AutoCAD]()
-  * [ComputerVision]()
-  * [Dialux]()
-  * [MongoDB]()
-  * [Object]()
-  * [Office]()
-  * [String](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/String)
-  * [Visualisation](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/Visualisation)
+* [About]()
+* [AutoCAD]()
+* [ComputerVision]()
+* [Dialux]()
+* [MongoDB]()
+* [Object]()
+* [Office]()
+* [String](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/String)
+* [Visualisation](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/Visualisation)
 
 ## View Extensions
-* [AECTech]()
-  * [AECTech Samples]()
-  * [MongoDB Configuration]()
+
+* [AECTech Samples]()
+* [MongoDB Configuration]()
