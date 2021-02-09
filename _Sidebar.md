@@ -11,6 +11,7 @@
 * [MongoDB]()
 * [Object]()
 * [Office]()
+  * [Excel]()
 * [String](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/String)
 * [Visualisation](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/Visualisation)
 
