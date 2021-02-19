@@ -9,7 +9,7 @@
 * [ComputerVision]()
 * [Dialux]()
 * [MongoDB]()
-* [Object]()
+* [Object](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/Object)
 * Office
   * [Excel](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/Office.Excel)
 * [String](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/String)
