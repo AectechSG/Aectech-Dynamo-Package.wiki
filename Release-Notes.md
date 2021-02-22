@@ -20,7 +20,7 @@ New:
 * Function 2
 
 Enhancement/Updates:
--
+* Update1
 
 Bug Fixes:
--
+- Bug fix 1
