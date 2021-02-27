@@ -1,6 +1,6 @@
 ## Releases
 
-* [Release Notes](https://github.com/AectechSG/Aectech-Dynamo-Package/wiki/Release-Notes)  
+* [Release Notes](https://github.com/AectechSG/Aectech-Dynamo-Package/releases)  
 
 ## Nodes
 
